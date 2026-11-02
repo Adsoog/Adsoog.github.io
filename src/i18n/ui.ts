@@ -9,8 +9,8 @@ export const defaultLang: Lang = 'es';
 
 export const ui = {
   es: {
-    'meta.title': 'Adso Martín Obregón | Lead Software Engineer',
-    'meta.description': 'Lead Software Engineer especializado en arquitecturas de backend escalables, automatización y obtención de datos, diseñando herramientas y productos digitales que resuelven problemas reales y optimizan procesos.',
+    'meta.title': 'Adso Martín Obregón | Software Engineer',
+    'meta.description': 'Software Engineer especializado en arquitecturas de backend escalables, automatización y obtención de datos, diseñando herramientas y productos digitales que resuelven problemas reales y optimizan procesos.',
     
     'nav.about': 'SOBRE MÍ',
     'nav.projects': 'PROYECTOS',
@@ -19,10 +19,10 @@ export const ui = {
     'nav.education': 'EDUCACIÓN',
     'nav.contact': 'CONTACTO',
 
-    'sidebar.tagline': 'Lead Software Engineer',
+    'sidebar.tagline': 'Software Engineer',
 
     'about.section_title': 'Sobre Mí',
-    'about.lead': 'Lead Software Engineer especializado en arquitecturas de backend escalables, automatización y obtención de datos. Diseño herramientas y productos digitales que resuelven problemas reales y optimizan procesos, adaptándome a cualquier reto tecnológico para entregar soluciones eficientes.',
+    'about.lead': 'Software Engineer especializado en arquitecturas de backend escalables, automatización y obtención de datos. Diseño herramientas y productos digitales que resuelven problemas reales y optimizan procesos, adaptándome a cualquier reto tecnológico para entregar soluciones eficientes.',
     'about.p1': 'Hola, soy Adso. Llevo <strong class="text-heading font-medium">3 años desarrollando y diseñando software profesionalmente</strong>, principalmente como desarrollador Full Stack. Con la evolución tecnológica y la integración de la IA, entendí que este rol trasciende el código: la programación siempre fue sobre <strong class="text-heading font-medium">solucionar problemas de raíz</strong>, lo que me llevó a expandir mi experiencia hacia todas las capas de la ingeniería de software.',
     'about.p2': 'Comprender a fondo el caso de uso, el flujo de los usuarios y los procesos de negocio es siempre el punto de partida. En mis años de trabajo he podido optimizar y reestructurar muchos de estos flujos para volverlos eficientes, confiables y medibles.',
     'about.p3': 'En mi trayectoria comencé con Laravel y rápidamente migré a <strong class="text-body font-medium">Django</strong>, donde consolidé fundamentos profundos: dominar el ORM, el modelado relacional y la arquitectura interna. Fui expandiéndome hacia el frontend moderno con <strong class="text-body font-medium">Astro, Tailwind CSS, HTMX, Pydantic, Django REST Framework y WebSockets</strong> para experiencias en tiempo real.',
@@ -49,8 +49,8 @@ export const ui = {
     'contact.wa_text': 'Hola Adso, vi tu portafolio y me gustaría conversar',
   },
   en: {
-    'meta.title': 'Adso Martín Obregón | Lead Software Engineer',
-    'meta.description': 'Lead Software Engineer specializing in scalable backend architectures, process automation, and data acquisition, designing digital tools and products that solve real-world problems and optimize workflows.',
+    'meta.title': 'Adso Martín Obregón | Software Engineer',
+    'meta.description': 'Software Engineer specializing in scalable backend architectures, process automation, and data acquisition, designing digital tools and products that solve real-world problems and optimize workflows.',
 
     'nav.about': 'ABOUT',
     'nav.projects': 'PROJECTS',
@@ -59,10 +59,10 @@ export const ui = {
     'nav.education': 'EDUCATION',
     'nav.contact': 'CONTACT',
 
-    'sidebar.tagline': 'Lead Software Engineer',
+    'sidebar.tagline': 'Software Engineer',
 
     'about.section_title': 'About Me',
-    'about.lead': 'Lead Software Engineer specializing in scalable backend architectures, process automation, and data acquisition. I design digital tools and products that solve real-world challenges and optimize workflows, adapting to any technical requirement to deliver robust solutions.',
+    'about.lead': 'Software Engineer specializing in scalable backend architectures, process automation, and data acquisition. I design digital tools and products that solve real-world challenges and optimize workflows, adapting to any technical requirement to deliver robust solutions.',
     'about.p1': "Hi, I'm Adso. I have been <strong class=\"text-heading font-medium\">designing and engineering software professionally for 3 years</strong>, primarily as a Full Stack Developer. With technological evolution and AI acceleration, I realized coding is fundamentally about <strong class=\"text-heading font-medium\">solving core problems</strong>, which drove me to expand my mastery across all software engineering domains.",
     'about.p2': 'Deeply understanding the use case, user journeys, and core business processes is always the first step. Over my career, I have optimized, scaled, and re-engineered multiple critical processes into reliable, measurable workflows.',
     'about.p3': 'My journey began with Laravel and quickly evolved to <strong class=\"text-body font-medium\">Django</strong>, where I mastered key architectural foundations: database internals, ORM optimization, and relational modeling. I progressively broadened into modern frontend with <strong class=\"text-body font-medium\">Astro, Tailwind CSS, HTMX, Pydantic, Django REST Framework, and WebSockets</strong> for real-time systems.',
